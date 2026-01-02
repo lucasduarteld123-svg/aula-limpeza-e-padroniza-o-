@@ -1,0 +1,3 @@
+1. Comprar material escolar
+2. Enviar relatório técnico
+3. Estudar sobre JSON
